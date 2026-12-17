@@ -59,7 +59,6 @@ h1 em { font-weight: 400; color: var(--green); }
 .stat { display: flex; gap: 10px; align-items: baseline; padding-right: 15px; }
 .stat strong { font: 24px var(--serif); color: var(--green-dark); }
 .stat span { font-size: 11px; color: #717970; }
-.stats-source { grid-column: 1 / -1; justify-self: end; color: #8a9088; font-size: 9px; letter-spacing: .03em; }
 
 
 .questions-section, .research-section, .notes-section { padding-top: 65px; scroll-margin-top: 22px; }
@@ -197,7 +196,6 @@ body.audio-dock-open .back-to-top { bottom: 110px; }
   .stat { display: block; }
   .stat strong { display: block; font-size: 20px; }
   .stat span { font-size: 9px; }
-  .stats-source { display: none; }
   .questions-section, .research-section, .notes-section { padding-top: 50px; }
   .toolbar { flex-wrap: wrap; }
   .search-wrap { max-width: none; flex-basis: 100%; }

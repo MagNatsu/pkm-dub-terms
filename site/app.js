@@ -256,8 +256,7 @@ function renderArchive(sections) {
   const host = $("#archive-sections");
   const visibleNotes = new Set([
     "Inconsistências da dobragem",
-    "Em falta",
-    "Fontes de episódios"
+    "Em falta"
   ]);
   sections.forEach(function (section) {
     if (section.title === "Dúvidas (?)" || section.title === "Chamadas identificadas" || !visibleNotes.has(section.title)) return;
