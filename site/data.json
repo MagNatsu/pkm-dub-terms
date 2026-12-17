@@ -211,7 +211,7 @@
       "attack": "[Cross Chop](<https://bulbapedia.bulbagarden.net/wiki/Cross_Chop_(move)>)",
       "bulbapedia": "—",
       "portuguese": "Golpe Cruzado",
-      "clips": "[ouvir DP068](</snippets/DP068_00-02-46.7_Cross_Chop.m4a>) · [ouvir SM081](</snippets/SM081_00-12-32.4_Cross_Chop.m4a>)"
+      "clips": "[ouvir DP068](</snippets/DP068_00-02-48.7_Cross_Chop.m4a>) · [ouvir SM081](</snippets/SM081_00-12-32.4_Cross_Chop.m4a>)"
     },
     {
       "attack": "[Crunch](<https://bulbapedia.bulbagarden.net/wiki/Crunch_(move)>)",
@@ -408,8 +408,8 @@
     {
       "attack": "[Fire Pledge](<https://bulbapedia.bulbagarden.net/wiki/Fire_Pledge_(move)>)",
       "bulbapedia": "Penhor de Fogo",
-      "portuguese": "BW077: Penhor de Fogo",
-      "clips": "[ouvir BW077](</snippets/BW077_00-18-37.0_Fire_Pledge.m4a>)"
+      "portuguese": "Penhor de Fogo",
+      "clips": "[ouvir BW077](</snippets/BW077_00-18-37.0_Fire_Pledge.m4a>) · [ouvir BW079*](</snippets/BW079_00-12-25.0_Fire_Pledge.m4a>) · [ouvir BW084*](</snippets/BW084_00-04-23.0_Fire_Pledge.m4a>)"
     },
     {
       "attack": "[Fire Punch](<https://bulbapedia.bulbagarden.net/wiki/Fire_Punch_(move)>)",
@@ -1499,7 +1499,7 @@
       "lines": [
         "A tabela inclui apenas chamadas em que o nome do ataque é audível.",
         "### Verificados sem chamada audível",
-        "- **Fire Pledge** — BW077 diz «Penhor de Fogo». BW092, SM022 e SM143 foram revistos, sem confirmação clara do nome.",
+        "- **Fire Pledge** — «Penhor de Fogo» em BW077; novas ocorrências sugeridas pelo Whisper em BW079* e BW084*. Os dois cortes precisam de confirmação auditiva direta. BW092, SM022 e SM143 continuam sem chamada clara.",
         "- **[Oblivion Wing](https://bulbapedia.bulbagarden.net/wiki/Oblivion_Wing_%28move%29)** — M17 e XYS05/S021 foram verificados; não encontrei o nome do ataque dito em PT-PT. A transcrição da dobragem inglesa de XYS05 só o identifica na descrição da ação. [Ouvir a cena XYS05 em PT-PT](<snippets/XYS05_00-06-18.0_Oblivion_Wing_cena_PT.m4a>).",
         "- **Mirror Move em BW064:** a legenda japonesa identifica o Mirror Move do Sigilyph aos 13:24. Procurei na dobragem até cinco minutos à volta da cena; no momento correspondente, a fala chama-lhe «hipnose», não «Ataque Espelhado»."
       ]
