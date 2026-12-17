@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ea">
+  <meta name="description" content="Levantamento de ataques, itens e habilidades Pokémon na dobragem portuguesa, com excertos de áudio para ouvir e comparar.">
+  <title>Pokémon — Dobragem PT-PT</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Pokémon PT-PT, início">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span>Pokémon <b>PT-PT</b></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#chamadas">Ataques</a>
+      <a href="#itens">Itens</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#notas">Notas</a>
+    </nav>
+    <span class="topbar-tag"><span class="status-dot"></span> Dobragem PT-PT</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Arquivo de termos · série Pokémon</p>
+        <h1>Que nomes dizem<br><em>em português?</em></h1>
+        <p class="hero-lede">Um levantamento de ataques, itens e habilidades na dobragem portuguesa. Pesquisa um termo, compara as formas ditas e ouve os excertos diretamente na página.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-back"></div>
+        <div class="orb orb-front"><span class="orb-seam"></span><span class="orb-center"></span></div>
+        <div class="art-caption"><span>PT</span><span>PORTUGAL</span></div>
+      </div>
+      <div class="stats" aria-label="Resumo do levantamento">
+        <div class="stat"><strong id="stat-moves">—</strong><span>ataques registados</span></div>
+        <div class="stat"><strong id="stat-items">—</strong><span>itens registados</span></div>
+        <div class="stat"><strong id="stat-abilities">—</strong><span>habilidades registadas</span></div>
+        <div class="stat"><strong id="stat-clips">—</strong><span>excertos para ouvir</span></div>
+        <div class="stats-source">Snapshot do levantamento, atualizado manualmente</div>
+      </div>
+    </section>
+
+    <section class="questions-section" id="duvidas">
+      <div class="section-kicker">01 / EM REVISÃO</div>
+      <div class="section-heading">
+        <div>
+          <h2>Dúvidas em aberto</h2>
+          <p>Casos em que a chamada ainda não ficou totalmente clara.</p>
+        </div>
+        <span class="section-count" id="doubts-count">—</span>
+      </div>
+      <div id="doubts-content" class="doubts-grid"></div>
+    </section>
+
+    <section class="research-section" id="chamadas">
+      <div class="section-kicker">02 / ATAQUES</div>
+      <div class="section-heading table-heading">
+        <div>
+          <h2>Chamadas identificadas</h2>
+          <p>O nome ouvido em PT-PT, com a tradução da Bulbapedia como referência.</p>
+        </div>
+        <span class="table-total" id="result-count">A carregar…</span>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="search" type="search" placeholder="Pesquisar ataque, item, habilidade ou episódio…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <button id="clear-search" class="clear-button" type="button">Limpar pesquisa</button>
+      </div>
+      <div class="table-shell" id="moves-table-shell">
+        <table class="move-table">
+          <thead>
+            <tr>
+              <th scope="col">Ataque</th>
+              <th scope="col">Dobragem</th>
+              <th scope="col">Excerto <small>Carrega para ouvir</small></th>
+              <th scope="col">Dobragem <small>Bulbapedia</small></th>
+            </tr>
+          </thead>
+          <tbody id="moves-body">
+            <tr><td colspan="4" class="loading-cell">A carregar o levantamento…</td></tr>
+          </tbody>
+        </table>
+        <div class="empty-state" id="moves-empty-state" hidden>
+          <span class="empty-symbol">⌕</span>
+          <strong>Não encontrei esse ataque.</strong>
+          <span>Experimenta outro nome ou limpa a pesquisa.</span>
+        </div>
+      </div>
+      <p class="table-footnote"><span class="footnote-mark">↳</span> As formas com <strong>?</strong> são incertas. As ocorrências adicionais seguem a prioridade definida no ficheiro de origem.</p>
+    </section>
+
+    <section class="research-section catalog-section" id="itens">
+      <div class="section-kicker">03 / ITENS</div>
+      <div class="section-heading table-heading">
+        <div>
+          <h2>Itens identificados</h2>
+          <p>Nomes ouvidos na dobragem, com os episódios e excertos confirmados.</p>
+        </div>
+        <span class="table-total" id="items-result-count">A carregar…</span>
+      </div>
+      <div class="table-shell" id="items-table-shell">
+        <table class="move-table">
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">Dobragem <small>Bulbapedia</small></th>
+              <th scope="col">Dobragem <small>Observada</small></th>
+              <th scope="col">Excerto <small>Carrega para ouvir</small></th>
+            </tr>
+          </thead>
+          <tbody id="items-body"></tbody>
+        </table>
+        <div class="empty-state" id="items-empty-state" hidden>
+          <span class="empty-symbol">⌕</span>
+          <strong>Não encontrei esse item.</strong>
+          <span>Experimenta outro nome ou limpa a pesquisa.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="research-section catalog-section" id="habilidades">
+      <div class="section-kicker">04 / HABILIDADES</div>
+      <div class="section-heading table-heading">
+        <div>
+          <h2>Habilidades identificadas</h2>
+          <p>Nomes confirmados no áudio dos episódios BW.</p>
+        </div>
+        <span class="table-total" id="abilities-result-count">A carregar…</span>
+      </div>
+      <div class="table-shell" id="abilities-table-shell">
+        <table class="move-table">
+          <thead>
+            <tr>
+              <th scope="col">Habilidade</th>
+              <th scope="col">Termo ouvido</th>
+              <th scope="col">Episódio</th>
+              <th scope="col">Excerto <small>Carrega para ouvir</small></th>
+            </tr>
+          </thead>
+          <tbody id="abilities-body"></tbody>
+        </table>
+        <div class="empty-state" id="abilities-empty-state" hidden>
+          <span class="empty-symbol">⌕</span>
+          <strong>Não encontrei essa habilidade.</strong>
+          <span>Experimenta outro nome ou limpa a pesquisa.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes-section" id="notas">
+      <div class="section-kicker">05 / DOBRAGEM PT-PT</div>
+      <div class="section-heading">
+        <div>
+          <h2>Notas do levantamento</h2>
+          <p>Diferenças observadas, chamadas em falta e fontes de episódios.</p>
+        </div>
+        <span class="notes-mark" aria-hidden="true">✳</span>
+      </div>
+      <div id="archive-sections" class="archive-sections"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><span class="brand-mark small" aria-hidden="true"><i></i></span> Pokémon PT-PT <span>·</span> Arquivo de termos</div>
+    <p>Um arquivo de escuta e comparação, feito a partir de episódios dobrados em Portugal.</p>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Voltar ao topo" title="Voltar ao topo" hidden>
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+      <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <aside class="audio-dock" id="audio-dock" aria-label="Leitor de excertos" hidden>
+    <div class="dock-art" aria-hidden="true"><span>♫</span></div>
+    <div class="dock-meta">
+      <span class="dock-kicker">A OUVIR AGORA</span>
+      <strong id="now-title">—</strong>
+      <span id="now-subtitle">Escolhe um excerto na tabela</span>
+    </div>
+    <audio id="audio-player" controls preload="metadata"></audio>
+    <button class="dock-close" id="close-player" type="button" aria-label="Fechar leitor">×</button>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
