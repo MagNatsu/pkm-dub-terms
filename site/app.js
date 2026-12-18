@@ -133,19 +133,6 @@ function appendInline(parent, source) {
   if (cursor < source.length) parent.appendChild(document.createTextNode(source.slice(cursor)));
 }
 
-function renderDoubts(doubts) {
-  const host = $("#doubts-content");
-  doubts.forEach(function (doubt) {
-    const card = document.createElement("article");
-    card.className = "doubt-card";
-    const text = document.createElement("p");
-    appendInline(text, doubt);
-    card.appendChild(text);
-    host.appendChild(card);
-  });
-  $("#doubts-count").textContent = String(doubts.length).padStart(2, "0");
-}
-
 function addCellContent(cell, label) {
   const labelElement = document.createElement("span");
   labelElement.className = "cell-label";
@@ -362,10 +349,6 @@ function attachInteractions() {
     const button = event.target.closest(".clip-button");
     if (button) playClip(button);
   });
-  $("#doubts-content").addEventListener("click", function (event) {
-    const button = event.target.closest(".clip-button");
-    if (button) playClip(button);
-  });
   $("#close-player").addEventListener("click", function () {
     const player = $("#audio-player");
     player.pause();
@@ -402,7 +385,6 @@ async function start() {
     const response = await fetch(DATA_FILE, { cache: "no-store" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
-    renderDoubts(data.doubts || []);
     state.totalClips = 0;
     renderCatalog("moves", data.moves || []);
     renderCatalog("items", data.items || []);

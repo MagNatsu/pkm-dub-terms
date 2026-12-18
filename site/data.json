@@ -1,5 +1,4 @@
 {
-  "doubts": [],
   "moves": [
     {
       "attack": "[Acid](<https://bulbapedia.bulbagarden.net/wiki/Acid_(move)>)",
@@ -1102,8 +1101,8 @@
     {
       "attack": "[Sand Tomb](<https://bulbapedia.bulbagarden.net/wiki/Sand_Tomb_(move)>)",
       "bulbapedia": "Sepultura de Areia (DP044–present) / Queda de Areia (AG128–AG162)",
-      "portuguese": "AG162: Queda de Areia<br>JN113: Sepultura de Areia",
-      "clips": "[ouvir AG162](</snippets/AG162_Queda_de_Areia.m4a>) · [ouvir JN113](</snippets/JN113_11-51.0_Sepultura_de_Areia_ASR_candidate.m4a>)"
+      "portuguese": "AG162: Queda de Areia<br>DP044, JN113: Sepultura de Areia",
+      "clips": "[ouvir AG162](</snippets/AG162_Queda_de_Areia.m4a>) · [ouvir DP044](</snippets/DP044_12-49.0_Sepultura_de_Areia.m4a>) · [ouvir JN113](</snippets/JN113_11-51.0_Sepultura_de_Areia_ASR_candidate.m4a>)"
     },
     {
       "attack": "[Sandstorm](<https://bulbapedia.bulbagarden.net/wiki/Sandstorm_(move)>)",
