@@ -1,6 +1,6 @@
 {
   "doubts": [
-    "**Sand Tomb:** o excerto anterior de SM074 estava fora da chamada; a possível menção por volta de 15:06 não é nítida o suficiente para confirmar."
+    "**Sand Tomb:** «Sepultura de Areia»* nos excertos SM077 e JN113 está por confirmar auditivamente; a referência anterior a SM074 estava fora da chamada."
   ],
   "moves": [
     {
@@ -1100,6 +1100,12 @@
       "bulbapedia": "—",
       "portuguese": "Ataque de Areia",
       "clips": "[ouvir BW080](</snippets/BW080_00-15-17.0_Sand_Attack.m4a>) · [ouvir XY125](</snippets/XY125_00-14-29.5_Sand_Attack.m4a>)"
+    },
+    {
+      "attack": "[Sand Tomb](<https://bulbapedia.bulbagarden.net/wiki/Sand_Tomb_(move)>)",
+      "bulbapedia": "—",
+      "portuguese": "Sepultura de Areia*",
+      "clips": "[ouvir SM077](</snippets/sand_tomb/SM077_05-39.7_Nanu_scene_ASR_candidate.m4a>) · [ouvir JN113](</snippets/sand_tomb/JN113_11-51.0_Sepultura_de_Areia_ASR_candidate.m4a>)"
     },
     {
       "attack": "[Sandstorm](<https://bulbapedia.bulbagarden.net/wiki/Sandstorm_(move)>)",
